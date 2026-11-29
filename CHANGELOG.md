@@ -208,6 +208,7 @@ breaking changes and how to migrate.
   case-insensitive.
 - The archive returned after a send no longer contains SMTP credentials.
 
+[Unreleased]: https://github.com/InitPHP/Mailer/compare/3.1.1...HEAD
 [3.1.1]: https://github.com/InitPHP/Mailer/compare/3.1.0...3.1.1
 [3.1.0]: https://github.com/InitPHP/Mailer/compare/3.0.0...3.1.0
 [3.0.0]: https://github.com/InitPHP/Mailer/compare/2.0.0...3.0.0
